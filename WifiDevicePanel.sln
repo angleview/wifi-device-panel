@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WifiDevicePanel.Core", "src\WifiDevicePanel.Core\WifiDevicePanel.Core.csproj", "{A7DE5A63-7C93-4AD6-93DF-74E170BC5401}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WifiDevicePanel.App", "src\WifiDevicePanel.App\WifiDevicePanel.App.csproj", "{2F27E0AE-AF5C-4B18-A69F-B7395583F8C4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WifiDevicePanel.Tests", "tests\WifiDevicePanel.Tests\WifiDevicePanel.Tests.csproj", "{AF8697A5-35E8-4A45-8A3A-7B505E4EC7B8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A7DE5A63-7C93-4AD6-93DF-74E170BC5401}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7DE5A63-7C93-4AD6-93DF-74E170BC5401}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7DE5A63-7C93-4AD6-93DF-74E170BC5401}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7DE5A63-7C93-4AD6-93DF-74E170BC5401}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F27E0AE-AF5C-4B18-A69F-B7395583F8C4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F27E0AE-AF5C-4B18-A69F-B7395583F8C4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F27E0AE-AF5C-4B18-A69F-B7395583F8C4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F27E0AE-AF5C-4B18-A69F-B7395583F8C4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AF8697A5-35E8-4A45-8A3A-7B505E4EC7B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF8697A5-35E8-4A45-8A3A-7B505E4EC7B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF8697A5-35E8-4A45-8A3A-7B505E4EC7B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF8697A5-35E8-4A45-8A3A-7B505E4EC7B8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

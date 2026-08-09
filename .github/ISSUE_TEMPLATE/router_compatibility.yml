@@ -1,0 +1,56 @@
+name: Router compatibility / 路由器兼容性
+description: Report a read-only client-list compatibility issue using redacted details.
+title: "[Router] "
+labels:
+  - router-compatibility
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not upload credentials, cookies, tokens, QR codes, serial numbers, full HTML/JSON responses, screenshots containing household devices, or public IP addresses. 请只提供最小化、脱敏后的字段结构。
+  - type: input
+    id: brand_model
+    attributes:
+      label: Brand and model / 品牌和型号
+      placeholder: Huawei HN8546X6-30
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware version / 固件版本
+      description: Redact operator- or subscriber-specific identifiers.
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Failure stage / 失败阶段
+      options:
+        - Detection / 识别
+        - Login / 登录
+        - Client list / 终端列表
+        - Session refresh / 会话刷新
+        - Logout / 注销
+        - Unknown / 未知
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Observed behavior / 实际表现
+    validations:
+      required: true
+  - type: textarea
+    id: redacted_shape
+    attributes:
+      label: Minimal redacted field shape / 最小脱敏字段结构
+      description: Replace every value with obvious fictional placeholders; do not attach a full response.
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check / 隐私确认
+      options:
+        - label: I verified that this report contains no credential, session secret, serial number, QR code, household device list, or complete router response.
+          required: true

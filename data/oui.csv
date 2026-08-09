@@ -1,0 +1,33 @@
+# Offline OUI subset for WifiDevicePanel
+# Format: IEEE assignment prefix, organization name
+# Source family: IEEE Registration Authority public OUI registry; update with application releases.
+000C29,VMware, Inc.
+001A11,Google, Inc.
+001B63,Apple, Inc.
+001E10,Huawei Technologies Co., Ltd.
+002568,Shenzhen Huawei Communication Technologies Co., Ltd.
+0050F2,Microsoft Corporation
+00E04C,Realtek Semiconductor Corp.
+00E0FC,Huawei Technologies Co., Ltd.
+04D9F5,ASUSTek COMPUTER INC.
+0C8268,TP-Link Corporation Limited
+10C61F,Huawei Technologies Co., Ltd.
+14CC20,TP-Link Corporation Limited
+246F28,Espressif Inc.
+28E31F,Xiaomi Communications Co Ltd
+3C5A37,Samsung Electronics Co.,Ltd
+48E7DA,AzureWave Technology Inc.
+50C7BF,TP-Link Corporation Limited
+5CC9D3,Pcloud Network Technology Co., Ltd.
+60A44C,ASUSTek COMPUTER INC.
+70A8E3,Huawei Technologies Co., Ltd.
+74DA38,Edimax Technology Co. Ltd.
+84A8E4,Huawei Technologies Co., Ltd.
+8C8590,Apple, Inc.
+9CEFD5,Panda Wireless, Inc.
+B827EB,Raspberry Pi Foundation
+C83A35,Tenda Technology Co.,Ltd.
+D850E6,ASUSTek COMPUTER INC.
+DC4F22,Espressif Inc.
+E45F01,Raspberry Pi Trading Ltd
+F4F5D8,Google, Inc.

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title description">
+  <title id="title">WiFi Device Panel application preview</title>
+  <description id="description">A privacy-safe UI preview using fictional network and device data.</description>
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#092f3d" flood-opacity="0.18"/>
+    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8f5f8"/>
+      <stop offset="1" stop-color="#f6fafb"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <circle cx="1120" cy="70" r="180" fill="#cde9ee" opacity="0.55"/>
+  <circle cx="75" cy="680" r="155" fill="#dceff2" opacity="0.75"/>
+
+  <g filter="url(#shadow)">
+    <rect x="55" y="42" width="1090" height="630" rx="18" fill="#f4f7f8" stroke="#c8d8dd"/>
+    <rect x="55" y="42" width="1090" height="86" rx="18" fill="#123f4c"/>
+    <rect x="55" y="110" width="1090" height="18" fill="#123f4c"/>
+  </g>
+
+  <g font-family="Segoe UI, Microsoft YaHei, sans-serif">
+    <text x="86" y="78" font-size="24" font-weight="700" fill="#ffffff">局域网设备面板</text>
+    <text x="86" y="106" font-size="14" fill="#cde3ec">Home Wi-Fi · 本机 192.168.1.24/24 · 网关 192.168.1.1</text>
+
+    <text x="790" y="72" font-size="13" fill="#cde3ec">网络</text>
+    <rect x="830" y="54" width="190" height="38" rx="7" fill="#ffffff"/>
+    <text x="846" y="78" font-size="14" fill="#173d48">Home Wi-Fi · 192.168.1.24/24</text>
+    <rect x="1032" y="54" width="86" height="38" rx="7" fill="#e6f2f4"/>
+    <text x="1047" y="78" font-size="14" fill="#174b58">重新检测</text>
+
+    <rect x="55" y="128" width="1090" height="62" fill="#ffffff" stroke="#d9e3e6"/>
+    <text x="82" y="165" font-size="14" fill="#3c5057">扫描模式</text>
+    <rect x="151" y="143" width="82" height="30" rx="6" fill="#f3f7f8" stroke="#cad8dc"/>
+    <text x="178" y="163" font-size="14" fill="#223f47">标准</text>
+    <text x="264" y="165" font-size="14" fill="#3c5057">范围 192.168.1.0/24</text>
+    <text x="460" y="165" font-size="14" fill="#3c5057">自动刷新 60 秒</text>
+    <rect x="905" y="142" width="94" height="32" rx="7" fill="#e9f2f4"/>
+    <text x="923" y="163" font-size="14" fill="#174b58">路由器设置</text>
+    <rect x="1010" y="142" width="106" height="32" rx="7" fill="#13758a"/>
+    <text x="1034" y="163" font-size="14" font-weight="600" fill="#ffffff">立即刷新</text>
+
+    <rect x="74" y="208" width="742" height="437" rx="10" fill="#ffffff" stroke="#d2dfe2"/>
+    <text x="96" y="242" font-size="18" font-weight="700" fill="#183b45">设备列表</text>
+    <text x="690" y="242" font-size="13" fill="#5e747b">在线 4 · 共 5 台</text>
+
+    <rect x="94" y="261" width="700" height="38" rx="7" fill="#f4f8f9"/>
+    <text x="108" y="285" font-size="13" fill="#526970">查看网络</text>
+    <text x="187" y="285" font-size="13" fill="#173d48">当前：Home Wi-Fi · 192.168.1.0/24</text>
+    <rect x="574" y="267" width="106" height="26" rx="5" fill="#e8f2f4"/>
+    <text x="591" y="285" font-size="12" fill="#174b58">复制全部设备</text>
+
+    <rect x="94" y="315" width="700" height="38" fill="#eaf1f3"/>
+    <text x="111" y="339" font-size="12" font-weight="600" fill="#3f5961">状态</text>
+    <text x="175" y="339" font-size="12" font-weight="600" fill="#3f5961">设备名称</text>
+    <text x="325" y="339" font-size="12" font-weight="600" fill="#3f5961">IP 地址</text>
+    <text x="435" y="339" font-size="12" font-weight="600" fill="#3f5961">MAC 地址</text>
+    <text x="590" y="339" font-size="12" font-weight="600" fill="#3f5961">推测类型</text>
+    <text x="705" y="339" font-size="12" font-weight="600" fill="#3f5961">来源</text>
+
+    <g font-size="12.5" fill="#25454e">
+      <rect x="94" y="353" width="700" height="48" fill="#ffffff"/>
+      <circle cx="128" cy="377" r="5" fill="#18a66a"/>
+      <text x="166" y="381">Home Router</text><text x="325" y="381">192.168.1.1</text><text x="435" y="381">02:11:22:33:44:01</text><text x="590" y="381">路由器</text><text x="705" y="381">ARP</text>
+
+      <rect x="94" y="401" width="700" height="48" fill="#f9fbfc"/>
+      <circle cx="128" cy="425" r="5" fill="#18a66a"/>
+      <text x="166" y="429">Living Room TV</text><text x="325" y="429">192.168.1.38</text><text x="435" y="429">02:11:22:33:44:38</text><text x="590" y="429">电视</text><text x="705" y="429">mDNS</text>
+
+      <rect x="94" y="449" width="700" height="48" fill="#ffffff"/>
+      <circle cx="128" cy="473" r="5" fill="#18a66a"/>
+      <text x="166" y="477">Phone</text><text x="325" y="477">192.168.1.52</text><text x="435" y="477">02:11:22:33:44:52</text><text x="590" y="477">手机</text><text x="705" y="477">Router</text>
+
+      <rect x="94" y="497" width="700" height="48" fill="#f9fbfc"/>
+      <circle cx="128" cy="521" r="5" fill="#18a66a"/>
+      <text x="166" y="525">Office Printer</text><text x="325" y="525">192.168.1.70</text><text x="435" y="525">02:11:22:33:44:70</text><text x="590" y="525">打印机</text><text x="705" y="525">Port 9100</text>
+
+      <rect x="94" y="545" width="700" height="48" fill="#ffffff"/>
+      <circle cx="128" cy="569" r="5" fill="#e4a11b"/>
+      <text x="166" y="573">Tablet</text><text x="325" y="573">192.168.1.86</text><text x="435" y="573">02:11:22:33:44:86</text><text x="590" y="573">移动设备</text><text x="705" y="573">Cache</text>
+    </g>
+
+    <text x="96" y="620" font-size="12" fill="#71858b">Sample data only · no real network identifiers</text>
+
+    <rect x="832" y="208" width="294" height="437" rx="10" fill="#ffffff" stroke="#d2dfe2"/>
+    <text x="854" y="243" font-size="18" font-weight="700" fill="#183b45">设备详情</text>
+    <text x="854" y="281" font-size="12" fill="#6a7e84">昵称</text>
+    <rect x="854" y="293" width="250" height="35" rx="6" fill="#f7fafb" stroke="#cedbdf"/>
+    <text x="866" y="315" font-size="13" fill="#294851">客厅电视</text>
+    <rect x="1006" y="340" width="98" height="31" rx="6" fill="#13758a"/>
+    <text x="1029" y="360" font-size="13" font-weight="600" fill="#ffffff">保存昵称</text>
+
+    <line x1="854" y1="393" x2="1104" y2="393" stroke="#dce6e8"/>
+    <text x="854" y="426" font-size="13" font-weight="600" fill="#294851">Living Room TV</text>
+    <text x="854" y="454" font-size="12" fill="#5f747a">状态：在线</text>
+    <text x="854" y="478" font-size="12" fill="#5f747a">IP：192.168.1.38</text>
+    <text x="854" y="502" font-size="12" fill="#5f747a">类型：电视（高置信度）</text>
+    <text x="854" y="526" font-size="12" fill="#5f747a">服务：mDNS · 8008</text>
+    <text x="854" y="550" font-size="12" fill="#5f747a">来源：ARP · mDNS</text>
+
+    <rect x="55" y="646" width="1090" height="26" rx="0" fill="#e7eff1"/>
+    <text x="76" y="664" font-size="11.5" fill="#536c73">扫描完成：发现 12 条证据，用时 4.2 秒。</text>
+    <text x="1000" y="664" font-size="11.5" fill="#536c73">路由器：未配置</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+name: Feature request / 功能建议
+description: Suggest a focused, privacy-preserving improvement.
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / 要解决的问题
+      description: Describe the user problem before proposing a solution.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior / 建议行为
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy and network impact / 隐私与网络影响
+      description: Explain new network requests, permissions, stored data, or router access, if any.
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check / 范围确认
+      options:
+        - label: This request does not require cloud upload, telemetry, device blocking, or router configuration changes.
+          required: false

@@ -1,0 +1,39 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.302
+      - name: Restore
+        run: dotnet restore .\WifiDevicePanel.sln
+      - name: Test
+        run: dotnet test .\WifiDevicePanel.sln -c Release --no-restore -warnaserror
+      - name: Restore Windows runtime
+        run: dotnet restore .\src\WifiDevicePanel.App\WifiDevicePanel.App.csproj -r win-x64
+      - name: Publish portable app
+        run: dotnet publish .\src\WifiDevicePanel.App\WifiDevicePanel.App.csproj -c Release -r win-x64 --self-contained true --no-restore -p:PublishSingleFile=false -o .\release\WifiDevicePanel-win-x64
+      - name: Package and hash
+        shell: pwsh
+        run: |
+          $zip = ".\release\WifiDevicePanel-${{ github.ref_name }}-win-x64.zip"
+          Compress-Archive -Path ".\release\WifiDevicePanel-win-x64\*" -DestinationPath $zip
+          $hash = (Get-FileHash -Algorithm SHA256 -LiteralPath $zip).Hash.ToLowerInvariant()
+          "$hash  $(Split-Path -Leaf $zip)" | Set-Content -Encoding ascii "$zip.sha256"
+      - name: Create GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: |
+            release/*.zip
+            release/*.sha256
